@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>SPACEBOT — V.86 Keychain</title>
+<meta name="claude:search" content="A single-page product showcase for SPACEBOT, a vacuum-sealed robot keychain on a silver hang-tag. Click the packaged robot to play a short animation and click again to watch it rewind. Dark monochrome look with pixel fonts, a Japanese-style spec card, a speech bubble saying Click me, and spec/log panels. Also known as a Y2K toy packaging landing page.">
+<meta name="description" content="SPACEBOT V.86 — interactive robot keychain package.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Pixelify+Sans:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#" aria-label="SPACEBOT home">
+    <span class="brand-jp">スペースボット</span>
+    <span class="brand-en">SPACEBOT</span>
+  </a>
+
+  <nav class="links" aria-label="Main">
+    <button class="slot active" data-view="product"><i></i><span>PRODUCT</span></button>
+    <button class="slot" data-view="specs"><i></i><span>SPECS</span></button>
+    <button class="slot" data-view="log"><i></i><span>LOG</span></button>
+  </nav>
+
+  <div class="nav-end">
+    <span class="ver">V.86</span>
+    <button class="snd" id="sndBtn" type="button" aria-pressed="true" aria-label="Sound on"><i></i><span>SND</span></button>
+    <button class="cart" id="cartBtn" aria-label="Add to cart">+ + +</button>
+  </div>
+</header>
+
+<main class="stage">
+  <div class="glow" aria-hidden="true"></div>
+
+  <div class="rig">
+  <button class="robot" id="robot" aria-label="Play SPACEBOT animation">
+    <video id="vid" class="top" src="assets/spacebot.webm" playsinline preload="auto"></video>
+    <video id="rev" src="assets/spacebot-rev.webm" playsinline preload="auto"></video>
+    <span class="bubble" aria-hidden="true">
+      <img src="assets/bubble.webp" alt="">
+      <b>Click me!</b>
+    </span>
+  </button>
+  </div>
+
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+
+  <p class="meta tl" id="metaTl">TYPE: KEYCHAIN
+(ACCESSORY)</p>
+  <p class="meta tr">PROD<br>19/10/2026</p>
+  <p class="meta br">438 / 63 PVC<br>/ NO. 0086</p>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -269,20 +269,3 @@ body::after{
   .panel{bottom:12px;left:auto;width:min(320px,50vw);max-height:80dvh}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
-/* sound toggle */
-.snd{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;height:36px;padding:0 12px;border:1.5px solid #3b3b40;border-radius:999px;
-  font:700 11px/1 var(--mono);letter-spacing:.14em;color:var(--silver);transition:border-color .15s,color .15s,transform .1s}
-.snd:hover{border-color:var(--silver);color:#fff}
-.snd:active{transform:translateY(1px)}
-.snd:focus-visible{outline:2px dashed var(--accent);outline-offset:4px}
-.snd i{display:block;width:14px;height:12px;background:
-  linear-gradient(currentColor,currentColor) 0 4px/4px 4px no-repeat,
-  linear-gradient(currentColor,currentColor) 6px 0/2px 12px no-repeat,
-  linear-gradient(currentColor,currentColor) 10px 2px/2px 8px no-repeat}
-.snd[aria-pressed="false"]{color:var(--dim)}
-.snd[aria-pressed="false"] i{background:
-  linear-gradient(currentColor,currentColor) 0 4px/4px 4px no-repeat,
-  linear-gradient(currentColor,currentColor) 6px 0/2px 12px no-repeat}
-.snd[aria-pressed="false"] span{text-decoration:line-through}
-@media (max-width:760px){ .snd{height:44px;padding:0 12px} .snd span{display:none} .nav-end{gap:8px} }

@@ -181,12 +181,3 @@ cart.addEventListener('click', () => {
     { translate: '0 0', offset: .65 }, { translate: '0 -6px', offset: .82 }, { translate: '0 0' },
   ], { duration: 560, easing: 'ease-out' });
 });
-
-/* ── sound: the clip has its own audio track; the toggle just mutes both videos ── */
-const snd = document.getElementById('sndBtn');
-snd.addEventListener('click', () => {
-  const on = snd.getAttribute('aria-pressed') !== 'true';
-  snd.setAttribute('aria-pressed', on);
-  snd.setAttribute('aria-label', on ? 'Sound on' : 'Sound off');
-  fwd.muted = rev.muted = !on;
-});
